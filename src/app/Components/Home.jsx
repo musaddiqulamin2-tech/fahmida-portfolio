@@ -262,16 +262,24 @@ export default function Home() {
                         <div className="contact-icon">✉</div>
                         <h3>Email Address</h3>
                         <p>your-email@gmail.com</p>
-                        <a href="mailto:your-email@gmail.com">
+                        <a className="contact-btn" href="mailto:your-email@gmail.com">
                             Send Email ↗
                         </a>
                     </div>
 
                     <div className="contact-card">
-                        <div className="contact-icon">☎</div>
+                        <div className="contact-icon contact-icon-phone" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" role="img" aria-label="Phone">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
                         <h3>Phone Number</h3>
-                        <p>+91 XXXXXXXXXX</p>
-                        <a href="tel:+91XXXXXXXXXX">
+                        <p>
+                            <a className="contact-phone-link" href="tel:+916901451594">
+                                +91 69014 51594
+                            </a>
+                        </p>
+                        <a className="contact-btn" href="tel:+916901451594">
                             Call Now ↗
                         </a>
                     </div>

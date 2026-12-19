@@ -329,7 +329,7 @@ a {
   color: #737d8c;
 }
 
-.contact-card a {
+.contact-card .contact-btn {
   display: inline-block;
   background: #14243b;
   color: white;
@@ -536,6 +536,13 @@ a {
   font-size: 38px;
   color: #c9a45c;
   margin-bottom: 15px;
+  line-height: 1;
+}
+
+.contact-icon-phone svg {
+  width: 42px;
+  height: 42px;
+  display: inline-block;
 }
 
 .contact-card h3 {
@@ -547,15 +554,32 @@ a {
   margin-bottom: 20px;
 }
 
-.contact-card a {
+.contact-phone-link {
+  color: #14243b;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.3px;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(201, 164, 92, 0.5);
+  padding-bottom: 2px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.contact-phone-link:hover {
+  color: #b18a42;
+  border-color: #b18a42;
+}
+
+.contact-card .contact-btn {
   display: inline-block;
   background: #14243b;
   color: white;
   padding: 13px 25px;
   border-radius: 5px;
+  transition: background 0.3s ease;
 }
 
-.contact-card a:hover {
+.contact-card .contact-btn:hover {
   background: #c9a45c;
 }
 
